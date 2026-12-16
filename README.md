@@ -1,5 +1,3 @@
-# Socioeconomic-Factors-Life-Expectancy-Econometric-Study-
-
 # The Impact of Socioeconomics on Life Expectancy: A Study of Russia
 
 ## Project Overview
